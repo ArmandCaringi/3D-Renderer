@@ -1,0 +1,5 @@
+grass.ppm: https://architextures.org/textures/3619
+banana.ppm: https://www.turbosquid.com/3d-models/3d-banana-1203279
+banana.obj: https://www.turbosquid.com/3d-models/3d-banana-1203279
+Banana_lp.obj: https://sketchfab.com/3d-models/low-poly-banana-fa66af3e1e2d43328f34110945bfb672
+suzanne.obj (modified): https://github.com/alecjacobson/common-3d-test-models/blob/8a4f8642acaf43f9cd7b67858a1502e1055ef202/data/suzanne.obj
